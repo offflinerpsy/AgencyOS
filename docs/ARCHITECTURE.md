@@ -30,9 +30,14 @@ The architecture separates five concerns:
 
 The owner can operate through:
 
-- a central Telegram Command Center;
-- a stable Telegram workstream topic;
-- Codex Desktop or CLI for direct engineering work.
+- a central Command Center in Slack, Teams, Google Chat, Telegram, or a branded web surface;
+- a stable channel, space, topic, or thread for each durable workstream;
+- Codex Desktop or CLI for direct engineering work;
+- WhatsApp, SMS, or email as bounded intake, approval, and notification edges.
+
+The current reference installation uses Telegram and Codex. Channel adapters translate native conversation identifiers into the canonical AgencyOS route; they do not own task state, memory, or project truth.
+
+Plane or a branded web dashboard is the visual projection for portfolio status, tasks, blockers, and delivery progress. It can issue bounded controls, but it does not replace the lifecycle database or project-native sources of truth.
 
 The Command Center is an inbox and orchestrator. It should not become the worker for every task. It can accept multiple requests while previous managed tasks continue independently.
 
@@ -44,7 +49,19 @@ A workstream route is stable:
 
 A physical Hermes or Codex session is disposable. It can be rotated, restarted, or replaced without changing the human route.
 
-Continuity is preserved through a revisioned Work Packet, artifact receipts, source receipts, and append-only events. This prevents a long-running Telegram topic from becoming dependent on one endlessly compressed model transcript.
+Continuity is preserved through a revisioned Work Packet, artifact receipts, source receipts, and append-only events. This prevents a long-running Slack thread, Teams channel conversation, Google Chat space, Telegram topic, or web session from becoming dependent on one endlessly compressed model transcript.
+
+## Channel adapter boundary
+
+Every owner surface implements the same small contract:
+
+1. authenticate the sender and organization;
+2. normalize the native channel/thread identifier;
+3. resolve the canonical client/project/workstream route;
+4. deliver bounded text, media, and control intent to Hermes;
+5. return concise status, approvals, and artifact links to the originating thread.
+
+The adapter must never become a second lifecycle authority. AgencyOS and project-native sources remain canonical even when the owner switches communication platforms.
 
 ## Direct execution
 

@@ -20,7 +20,7 @@
   <g filter="url(#shadow)">
     <rect x="80" y="245" rx="22" width="250" height="138" class="box"/>
     <circle cx="126" cy="292" r="25" fill="url(#done)"/><text x="126" y="300" class="num" text-anchor="middle">1</text>
-    <text x="165" y="293" class="h">Owner intent</text><text x="110" y="340" class="body">Plain-language task</text><text x="110" y="366" class="body">Telegram or Codex</text>
+    <text x="165" y="293" class="h">Owner intent</text><text x="110" y="340" class="body">Plain-language task</text><text x="110" y="366" class="body">Any channel or Codex</text>
     <rect x="405" y="245" rx="22" width="300" height="138" class="box"/>
     <circle cx="451" cy="292" r="25" fill="url(#direct)"/><text x="451" y="300" class="num" text-anchor="middle">2</text>
     <text x="490" y="293" class="h">Hermes routing</text><text x="435" y="340" class="body">Client · project · workstream</text><text x="435" y="366" class="body">Scope · capability · risk</text>
@@ -40,7 +40,7 @@
     <text x="120" y="592" class="body">Research · content · files · analysis · read-only checks</text>
     <rect x="120" y="625" rx="16" width="185" height="82" class="chip"/><text x="212" y="660" class="h" text-anchor="middle">Tools</text><text x="212" y="688" class="body" text-anchor="middle">Skills · MCP</text>
     <rect x="350" y="625" rx="16" width="185" height="82" class="chip"/><text x="442" y="660" class="h" text-anchor="middle">Work</text><text x="442" y="688" class="body" text-anchor="middle">Bounded execution</text>
-    <rect x="580" y="625" rx="16" width="180" height="82" class="chip"/><text x="670" y="660" class="h" text-anchor="middle">Return</text><text x="670" y="688" class="body" text-anchor="middle">Same topic</text>
+    <rect x="580" y="625" rx="16" width="180" height="82" class="chip"/><text x="670" y="660" class="h" text-anchor="middle">Return</text><text x="670" y="688" class="body" text-anchor="middle">Same thread</text>
     <path d="M305 666H337M535 666H567" stroke="#42d9f2" stroke-width="4" marker-end="url(#aC)"/>
     <rect x="860" y="500" rx="28" width="660" height="260" fill="#231542" stroke="#9674ff" stroke-width="3"/>
     <text x="900" y="555" class="h" fill="#c6b2ff">Durable background lifecycle</text>

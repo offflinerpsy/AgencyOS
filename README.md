@@ -65,7 +65,7 @@ The architecture deliberately separates the human experience from the technical 
 
 ### 1. The owner speaks naturally
 
-The owner can start in a central Telegram Command Center, continue inside a dedicated workstream topic, or work directly through Codex Desktop/CLI.
+The owner can start in the communication surface the organization already uses, continue inside a dedicated channel, space, or thread, or work directly through Codex Desktop/CLI. A US agency can use Slack as the primary Command Center; Microsoft 365 organizations can use Teams; Google Workspace teams can use Google Chat. Telegram remains an excellent low-friction option for founder-led and private operations.
 
 There is no requirement to translate business intent into internal machinery. The system resolves:
 
@@ -85,7 +85,7 @@ Hermes is the always-available operator layer. It owns the conversational route,
 
 Its job is not to hoard every task inside one endless model turn. Its job is to understand intent, select the right lane, and preserve continuity.
 
-Stable Telegram topics represent long-lived human workstreams such as:
+Stable channels, spaces, or topics represent long-lived human workstreams such as:
 
 - Website & CMS
 - SEO / GEO / AI Search
@@ -94,7 +94,26 @@ Stable Telegram topics represent long-lived human workstreams such as:
 - Research
 - Internal Agency Engineering
 
-A topic is a durable human route. A model session is a replaceable technical episode.
+A human-facing thread is a durable route. A model session is a replaceable technical episode.
+
+### Channel-agnostic by design
+
+AgencyOS does not make a messenger the database. Every integration maps its native conversation identifiers onto the same canonical route:
+
+`organization → client → project → workstream → thread`
+
+| Surface | Best fit | AgencyOS experience |
+|---|---|---|
+| **Slack** | US agencies, digital teams, startups, and client collaboration | Command Center channel, workstream channels, task threads, interactive actions, and Slack Connect |
+| **Microsoft Teams** | Enterprise and Microsoft 365 organizations | Teams and channels, threaded work, bot conversations, approvals, and Adaptive Cards |
+| **Google Chat** | Google Workspace-first companies | Spaces, threads, Chat app actions, and status cards |
+| **Telegram** | Founder-led operations, private teams, and mobile-first control | Forum topics, fast bot interaction, voice, media, and owner controls |
+| **WhatsApp, SMS, and email** | Low-friction client intake, approvals, and alerts | Short requests and notifications linked back to the canonical task or Plane view |
+| **Codex Desktop / CLI** | Engineering and implementation work | Direct access to the same project boundaries, memory, tools, and evidence contract |
+
+The current reference installation uses Telegram and Codex. Other surfaces are deployment adapters: changing the front door does not migrate project data, duplicate memory, or create a second lifecycle authority.
+
+Plane or a branded web dashboard provides the visual command view: active work, ownership, status, blockers, and delivery progress. It is a projection of AgencyOS state, not a competing source of truth. Conversation remains the fastest way to direct the system; the dashboard remains the fastest way to see the portfolio.
 
 ### 3. Project truth stays where it belongs
 
@@ -244,10 +263,11 @@ AgencyOS runs on the agency’s own machines and uses the agency’s existing au
 
 | Component | Role |
 |---|---|
-| **Hermes** | Telegram operator, workstream routing, tools, continuity, owner reporting |
+| **Hermes** | Channel-agnostic operator, workstream routing, tools, continuity, owner reporting |
 | **Codex Desktop / CLI** | Engineering work, code/file operations, ephemeral workers |
 | **AgencyOS v2** | Durable task/run/control/review authority |
 | **SQLite** | Local transactions, lifecycle, memory, recall, usage observability |
+| **Plane / web dashboard** | Visual portfolio, task, status, and blocker projection |
 | **Skills + MCP** | Typed capabilities for browser, files, analytics, documents, CMS and project tooling |
 | **Project DB + Git + Docs** | Canonical client truth |
 | **Private Agent Bridge** | Signed machine-to-machine requests and handoffs without becoming lifecycle authority |
@@ -269,7 +289,7 @@ The bridge provides:
 - durable inbox/outbox storage;
 - explicit acknowledgements;
 - retry, backoff, deduplication, and dead-letter handling;
-- wake/status visibility through a guarded bot-to-bot Telegram channel.
+- optional wake/status visibility through a guarded communication channel.
 
 The bridge never executes shell commands and never becomes a second task authority. Each host decides locally whether a transported request is allowed to become work.
 
@@ -365,7 +385,7 @@ Every deployment is shaped around the client organization:
 
 - team structure and decision rights;
 - active clients and project portfolio;
-- Telegram/Slack/Teams or other owner surfaces;
+- Slack, Teams, Google Chat, Telegram, WhatsApp, SMS, email, or a branded web owner surface;
 - CRM, CMS, analytics, documents, spreadsheets, and browser workflows;
 - existing repositories and databases;
 - security constraints and approval boundaries;

@@ -19,10 +19,14 @@ Local-first does not mean single-machine-only. It means the organization retains
 
 ### Owner/operator layer
 
-- Telegram workstream topics;
+- Slack channels and threads, Teams channels, Google Chat spaces, Telegram topics, or a branded web surface;
+- optional WhatsApp, SMS, and email intake/notification edges;
+- Plane or a branded web dashboard for visual portfolio control;
 - Hermes gateway;
 - Codex Desktop/CLI;
 - concise status and owner controls.
+
+The reference deployment currently uses Telegram. A typical US B2B deployment is Slack-first, with Teams offered for Microsoft 365 organizations and Google Chat for Google Workspace-first teams. The selected surface is an adapter; it does not change the underlying task, memory, evidence, or project authority model.
 
 ### Control plane
 

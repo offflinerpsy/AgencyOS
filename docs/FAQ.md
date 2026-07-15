@@ -8,6 +8,10 @@ No. This repository is a public architecture and product showcase. The implement
 
 No. The model is one component. AgencyOS also includes routing, project federation, durable task lifecycle, workers, evidence, review, memory, browser/tool capability, observability, pause controls, and recovery.
 
+## Does AgencyOS require Telegram?
+
+No. Telegram is the owner surface used by the current reference installation, not an architectural dependency. AgencyOS can be deployed behind Slack, Microsoft Teams, Google Chat, Telegram, or a branded web interface. WhatsApp, SMS, and email are best used as low-friction intake, approval, and notification channels. Every surface maps into the same canonical client/project/workstream route, so changing the messenger does not duplicate tasks or memory.
+
 ## Does every request create a background task?
 
 No. Routine research, read-only work, content, files, and small local edits use the Direct Lane. Managed lifecycle is reserved for work that needs durability, external writes, formal evidence, retry, or parallel execution.

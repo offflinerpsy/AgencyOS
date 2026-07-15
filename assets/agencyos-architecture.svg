@@ -25,7 +25,7 @@
   <g filter="url(#shadow)">
     <rect x="90" y="238" rx="22" width="350" height="140" class="glass"/>
     <circle cx="148" cy="308" r="34" fill="url(#amber)"/><path d="M132 316c10-16 23-16 33 0M148 289v18" stroke="#0b1420" stroke-width="6" stroke-linecap="round" fill="none"/>
-    <text x="202" y="292" class="h2">Owner</text><text x="202" y="326" class="body">Telegram or Codex</text><text x="202" y="353" class="small">A task in plain language</text>
+    <text x="202" y="292" class="h2">Owner</text><text x="202" y="326" class="body">Any channel or Codex</text><text x="202" y="353" class="small">A task in plain language</text>
     <rect x="600" y="224" rx="26" width="720" height="166" fill="#112b43" stroke="#39cbed" stroke-width="3" filter="url(#glow)"/>
     <text x="960" y="274" text-anchor="middle" class="label" fill="#5de4ff">HERMES · 00 COMMAND CENTER</text>
     <text x="960" y="319" text-anchor="middle" class="h2">Resolves context → project → route</text>
@@ -45,7 +45,7 @@
     <rect x="90" y="480" rx="28" width="820" height="330" fill="#0d2841" stroke="#31cce8" stroke-width="3"/>
     <text x="135" y="535" class="h2" fill="#5de4ff">DIRECT LANE · Work inside the stable route</text>
     <text x="135" y="570" class="small">Research · content · files · read-only work · reversible local edits</text>
-    <rect x="135" y="610" rx="18" width="210" height="120" class="chip"/><text x="240" y="653" text-anchor="middle" class="h3">Hermes</text><text x="240" y="684" text-anchor="middle" class="small">route coordinator</text><text x="240" y="710" text-anchor="middle" class="small">in the active topic</text>
+    <rect x="135" y="610" rx="18" width="210" height="120" class="chip"/><text x="240" y="653" text-anchor="middle" class="h3">Hermes</text><text x="240" y="684" text-anchor="middle" class="small">route coordinator</text><text x="240" y="710" text-anchor="middle" class="small">in the active thread</text>
     <rect x="395" y="610" rx="18" width="210" height="120" class="chip"/><text x="500" y="653" text-anchor="middle" class="h3">Tools &amp; Skills</text><text x="500" y="684" text-anchor="middle" class="small">MCP · browser</text><text x="500" y="710" text-anchor="middle" class="small">files · analytics</text>
     <rect x="655" y="610" rx="18" width="210" height="120" class="chip"/><text x="760" y="653" text-anchor="middle" class="h3">Project Truth</text><text x="760" y="684" text-anchor="middle" class="small">DB · Git · Docs</text><text x="760" y="710" text-anchor="middle" class="small">artifacts</text>
     <path d="M345 670 H385" stroke="#52dfff" stroke-width="4" marker-end="url(#arrowC)"/><path d="M605 670 H645" stroke="#52dfff" stroke-width="4" marker-end="url(#arrowC)"/>
