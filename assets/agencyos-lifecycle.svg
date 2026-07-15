@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AgencyOS task lifecycle</title>
+  <desc id="desc">Owner intent is routed by Hermes into direct work or a durable managed lifecycle with evidence and independent review.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#15102e"/></linearGradient>
+    <linearGradient id="direct" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1fd4ee"/><stop offset="1" stop-color="#3977ff"/></linearGradient>
+    <linearGradient id="managed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8d70f7"/><stop offset="1" stop-color="#c45cff"/></linearGradient>
+    <linearGradient id="done" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbd5c"/><stop offset="1" stop-color="#ff7d57"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".35"/></filter>
+    <marker id="aC" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#42d9f2"/></marker>
+    <marker id="aV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a985ff"/></marker>
+    <style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#edf7ff}.k{font-size:19px;font-weight:700;letter-spacing:.08em}.title{font-size:54px;font-weight:800}.sub{font-size:24px;fill:#aebfd1}.h{font-size:26px;font-weight:750}.body{font-size:19px;fill:#aec2d5}.num{font-size:22px;font-weight:800}.box{fill:#102238;stroke:#31516b;stroke-width:2}.chip{fill:#111f34;stroke:#36526d;stroke-width:2}</style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1450" cy="120" r="250" fill="#703bd4" opacity=".10"/><circle cx="150" cy="780" r="250" fill="#1cbfdf" opacity=".08"/>
+  <text x="80" y="78" class="k" fill="#4bdff5">AGENCYOS · EXECUTION MODEL</text>
+  <text x="80" y="145" class="title">From owner intent to verified outcome</text>
+  <text x="80" y="187" class="sub">The owner sees one workflow. The system applies only the control the work actually needs.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="245" rx="22" width="250" height="138" class="box"/>
+    <circle cx="126" cy="292" r="25" fill="url(#done)"/><text x="126" y="300" class="num" text-anchor="middle">1</text>
+    <text x="165" y="293" class="h">Owner intent</text><text x="110" y="340" class="body">Plain-language task</text><text x="110" y="366" class="body">Telegram or Codex</text>
+    <rect x="405" y="245" rx="22" width="300" height="138" class="box"/>
+    <circle cx="451" cy="292" r="25" fill="url(#direct)"/><text x="451" y="300" class="num" text-anchor="middle">2</text>
+    <text x="490" y="293" class="h">Hermes routing</text><text x="435" y="340" class="body">Client · project · workstream</text><text x="435" y="366" class="body">Scope · capability · risk</text>
+    <rect x="780" y="245" rx="22" width="270" height="138" class="box"/>
+    <circle cx="826" cy="292" r="25" fill="url(#managed)"/><text x="826" y="300" class="num" text-anchor="middle">3</text>
+    <text x="865" y="293" class="h">Select lane</text><text x="810" y="340" class="body">Fast direct work</text><text x="810" y="366" class="body">or durable managed work</text>
+  </g>
+  <path d="M330 314H390" stroke="#42d9f2" stroke-width="5" marker-end="url(#aC)"/><path d="M705 314H765" stroke="#42d9f2" stroke-width="5" marker-end="url(#aC)"/>
+
+  <path d="M915 383V450H440V490" fill="none" stroke="#42d9f2" stroke-width="5" marker-end="url(#aC)"/>
+  <path d="M915 383V450H1130V490" fill="none" stroke="#a985ff" stroke-width="5" marker-end="url(#aV)"/>
+  <text x="410" y="455" class="k" text-anchor="end" fill="#4bdff5">DIRECT</text><text x="1160" y="455" class="k" fill="#b99eff">MANAGED V2</text>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="500" rx="28" width="720" height="260" fill="#0d2942" stroke="#2bd5ed" stroke-width="3"/>
+    <text x="120" y="555" class="h" fill="#5ce4f7">Work in the stable route</text>
+    <text x="120" y="592" class="body">Research · content · files · analysis · read-only checks</text>
+    <rect x="120" y="625" rx="16" width="185" height="82" class="chip"/><text x="212" y="660" class="h" text-anchor="middle">Tools</text><text x="212" y="688" class="body" text-anchor="middle">Skills · MCP</text>
+    <rect x="350" y="625" rx="16" width="185" height="82" class="chip"/><text x="442" y="660" class="h" text-anchor="middle">Work</text><text x="442" y="688" class="body" text-anchor="middle">Bounded execution</text>
+    <rect x="580" y="625" rx="16" width="180" height="82" class="chip"/><text x="670" y="660" class="h" text-anchor="middle">Return</text><text x="670" y="688" class="body" text-anchor="middle">Same topic</text>
+    <path d="M305 666H337M535 666H567" stroke="#42d9f2" stroke-width="4" marker-end="url(#aC)"/>
+    <rect x="860" y="500" rx="28" width="660" height="260" fill="#231542" stroke="#9674ff" stroke-width="3"/>
+    <text x="900" y="555" class="h" fill="#c6b2ff">Durable background lifecycle</text>
+    <text x="900" y="592" class="body">External writes · parallel work · retry · formal evidence</text>
+    <g>
+      <rect x="900" y="625" rx="14" width="105" height="82" class="chip"/><text x="952" y="660" class="h" text-anchor="middle">Task</text><text x="952" y="688" class="body" text-anchor="middle">scope</text>
+      <rect x="1030" y="625" rx="14" width="105" height="82" class="chip"/><text x="1082" y="660" class="h" text-anchor="middle">Queue</text><text x="1082" y="688" class="body" text-anchor="middle">outbox</text>
+      <rect x="1160" y="625" rx="14" width="105" height="82" class="chip"/><text x="1212" y="660" class="h" text-anchor="middle">Worker</text><text x="1212" y="688" class="body" text-anchor="middle">fenced</text>
+      <rect x="1290" y="625" rx="14" width="105" height="82" class="chip"/><text x="1342" y="660" class="h" text-anchor="middle">Proof</text><text x="1342" y="688" class="body" text-anchor="middle">evidence</text>
+      <rect x="1420" y="625" rx="14" width="65" height="82" class="chip"/><text x="1452" y="660" class="h" text-anchor="middle">QA</text><text x="1452" y="688" class="body" text-anchor="middle">review</text>
+      <path d="M1005 666H1018M1135 666H1148M1265 666H1278M1395 666H1408" stroke="#a985ff" stroke-width="4" marker-end="url(#aV)"/>
+    </g>
+  </g>
+
+  <rect x="80" y="805" rx="17" width="1440" height="58" fill="#0f2237" stroke="#34536d" stroke-width="2"/>
+  <text x="360" y="842" text-anchor="middle" class="body" fill="#4bdff5">OWNER STAYS FREE</text>
+  <text x="800" y="842" text-anchor="middle" class="body">durable state survives the chat</text>
+  <text x="1240" y="842" text-anchor="middle" class="body" fill="#c6b2ff">EVIDENCE BEFORE DONE</text>
+</svg>

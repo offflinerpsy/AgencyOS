@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AgencyOS six-layer memory architecture</title>
+  <desc id="desc">Six memory layers separate fast core rules, active continuity, evidence, scoped retrieval, project truth, and cold history.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#15102d"/></linearGradient>
+    <linearGradient id="g1"><stop stop-color="#20d6ff"/><stop offset="1" stop-color="#3977ff"/></linearGradient>
+    <linearGradient id="g2"><stop stop-color="#56c9ff"/><stop offset="1" stop-color="#6c7cff"/></linearGradient>
+    <linearGradient id="g3"><stop stop-color="#7d79ff"/><stop offset="1" stop-color="#9d6fff"/></linearGradient>
+    <linearGradient id="g4"><stop stop-color="#a76dff"/><stop offset="1" stop-color="#c85dff"/></linearGradient>
+    <linearGradient id="g5"><stop stop-color="#d06aff"/><stop offset="1" stop-color="#e477cb"/></linearGradient>
+    <linearGradient id="g6"><stop stop-color="#ffbd5c"/><stop offset="1" stop-color="#ff7c58"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#000" flood-opacity=".38"/></filter>
+    <style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#edf7ff}.k{font-size:19px;font-weight:700;letter-spacing:.08em}.title{font-size:54px;font-weight:800}.sub{font-size:24px;fill:#aebfd1}.h{font-size:25px;font-weight:780}.body{font-size:18px;fill:#c0d0df}.small{font-size:16px;fill:#91a9bd}.badge{font-size:20px;font-weight:800}</style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1450" cy="100" r="260" fill="#753bd8" opacity=".10"/><circle cx="100" cy="800" r="240" fill="#20cdec" opacity=".08"/>
+  <text x="120" y="78" class="k" fill="#4bdff5">AGENCYOS · MEMORY MODEL</text>
+  <text x="80" y="145" class="title">Layered memory. Durable truth.</text>
+  <text x="80" y="187" class="sub">Fast context, continuity, source-backed recall, and canonical project truth stay separate.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="252" rx="22" width="1380" height="82" fill="#10243b" stroke="#27506b" stroke-width="2"/>
+    <rect x="110" y="252" rx="22" width="16" height="82" fill="url(#g1)"/>
+    <text x="155" y="286" class="badge" fill="#56e1f7">1 · HOT CORE</text><text x="390" y="286" class="h">Rules and verified facts</text><text x="390" y="315" class="small">owner · client · project · bounded and revisioned</text><text x="1370" y="303" class="body" text-anchor="end">Load once per fresh session</text>
+
+    <rect x="140" y="352" rx="22" width="1320" height="82" fill="#10223a" stroke="#31506f" stroke-width="2"/>
+    <rect x="140" y="352" rx="22" width="16" height="82" fill="url(#g2)"/>
+    <text x="185" y="386" class="badge" fill="#69cfff">2 · WORK PACKET</text><text x="470" y="386" class="h">Current operational state</text><text x="470" y="415" class="small">objective · exact instruction · constraints · verified result · open loops · next action</text><text x="1340" y="403" class="body" text-anchor="end">Resume without rediscovery</text>
+
+    <rect x="170" y="452" rx="22" width="1260" height="82" fill="#121f3a" stroke="#435176" stroke-width="2"/>
+    <rect x="170" y="452" rx="22" width="16" height="82" fill="url(#g3)"/>
+    <text x="215" y="486" class="badge" fill="#8f84ff">3 · EVENTS &amp; PROOF</text><text x="535" y="486" class="h">Append-only history and artifact receipts</text><text x="535" y="515" class="small">events · checkpoints · hashes · evidence · review receipts</text><text x="1310" y="503" class="body" text-anchor="end">Prove what happened</text>
+
+    <rect x="200" y="552" rx="22" width="1200" height="82" fill="#171d3a" stroke="#5f4d7b" stroke-width="2"/>
+    <rect x="200" y="552" rx="22" width="16" height="82" fill="url(#g4)"/>
+    <text x="245" y="586" class="badge" fill="#be86ff">4 · SCOPED RECALL</text><text x="540" y="586" class="h">FTS5/BM25 over approved sources</text><text x="540" y="615" class="small">exact client/project scope · source receipts · no cross-client fallback</text><text x="1280" y="603" class="body" text-anchor="end">Retrieve older facts</text>
+
+    <rect x="230" y="652" rx="22" width="1140" height="82" fill="#1c1938" stroke="#754b7f" stroke-width="2"/>
+    <rect x="230" y="652" rx="22" width="16" height="82" fill="url(#g5)"/>
+    <text x="275" y="686" class="badge" fill="#df7fe4">5 · PROJECT TRUTH</text><text x="570" y="686" class="h">DB · Git · Vault · Docs · CMS state</text><text x="570" y="715" class="small">canonical sources override summaries and stale recall</text><text x="1250" y="703" class="body" text-anchor="end">Own the real work</text>
+
+    <rect x="260" y="752" rx="22" width="1080" height="82" fill="#241937" stroke="#8b5369" stroke-width="2"/>
+    <rect x="260" y="752" rx="22" width="16" height="82" fill="url(#g6)"/>
+    <text x="305" y="786" class="badge" fill="#ffbd68">6 · COLD HISTORY</text><text x="570" y="786" class="h">Raw sessions, archives, old reports</text><text x="570" y="815" class="small">forensic recovery and audit · never primary authority</text><text x="1220" y="803" class="body" text-anchor="end">Preserve, do not preload</text>
+  </g>
+</svg>

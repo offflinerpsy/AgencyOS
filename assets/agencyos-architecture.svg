@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img" aria-labelledby="title desc">
+  <title id="title">AgencyOS architecture</title>
+  <desc id="desc">A task flows from the owner through Hermes routing into direct or managed execution, supported by six memory layers and safety controls.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="0.55" stop-color="#0a1630"/><stop offset="1" stop-color="#120d2b"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20d6ff"/><stop offset="1" stop-color="#3977ff"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8e7cff"/><stop offset="1" stop-color="#c75cff"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbe5c"/><stop offset="1" stop-color="#ff7b54"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+    <marker id="arrowC" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#52dfff"/></marker>
+    <marker id="arrowV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a985ff"/></marker>
+    <style>
+      text{font-family:"Segoe UI",Arial,sans-serif;fill:#eef7ff}.small{font-size:19px;fill:#a9bdd1}.body{font-size:22px}.label{font-size:20px;font-weight:700;letter-spacing:.04em}.title{font-size:58px;font-weight:800}.sub{font-size:27px;fill:#bdd0e5}.h2{font-size:30px;font-weight:800}.h3{font-size:25px;font-weight:700}.mono{font-family:"Cascadia Mono","Segoe UI",monospace;font-size:18px}.box{fill:#101f35;stroke:#27445f;stroke-width:2}.glass{fill:#12243b;fill-opacity:.86;stroke:#365b7a;stroke-width:2}.chip{fill:#152941;stroke:#35536d;stroke-width:1.5}.memory{fill:#0e1b2d;stroke:#263d56;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1920" height="1200" fill="url(#bg)"/>
+  <circle cx="240" cy="140" r="240" fill="#0c5a86" opacity=".12"/><circle cx="1710" cy="300" r="320" fill="#7a3be0" opacity=".10"/>
+
+  <text x="90" y="82" class="label" fill="#59deff">AGENCYOS · LOCAL-FIRST AI AGENCY</text>
+  <text x="90" y="145" class="title">One entry point. Two execution modes.</text>
+  <text x="90" y="188" class="sub">Federated projects, durable memory, and controlled external changes</text>
+
+  <!-- Owner and router -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="238" rx="22" width="350" height="140" class="glass"/>
+    <circle cx="148" cy="308" r="34" fill="url(#amber)"/><path d="M132 316c10-16 23-16 33 0M148 289v18" stroke="#0b1420" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <text x="202" y="292" class="h2">Owner</text><text x="202" y="326" class="body">Telegram or Codex</text><text x="202" y="353" class="small">A task in plain language</text>
+    <rect x="600" y="224" rx="26" width="720" height="166" fill="#112b43" stroke="#39cbed" stroke-width="3" filter="url(#glow)"/>
+    <text x="960" y="274" text-anchor="middle" class="label" fill="#5de4ff">HERMES · 00 COMMAND CENTER</text>
+    <text x="960" y="319" text-anchor="middle" class="h2">Resolves context → project → route</text>
+    <text x="960" y="355" text-anchor="middle" class="small">Stable workstreams: Site · SEO · KPI &amp; Tables · Operations</text>
+    <rect x="1480" y="238" rx="22" width="350" height="140" class="glass"/>
+    <text x="1522" y="286" class="h2">Engineering entry</text><text x="1522" y="324" class="body">Codex Desktop / CLI</text><text x="1522" y="353" class="small">The same local operating contour</text>
+  </g>
+  <path d="M440 308 H585" stroke="#ffae5a" stroke-width="5" marker-end="url(#arrowC)"/><path d="M1480 308 H1336" stroke="#a985ff" stroke-width="5" marker-end="url(#arrowV)"/>
+
+  <!-- Split -->
+  <path d="M960 390 V440 H500 V475" fill="none" stroke="#52dfff" stroke-width="5" marker-end="url(#arrowC)"/>
+  <path d="M960 390 V440 H1420 V475" fill="none" stroke="#a985ff" stroke-width="5" marker-end="url(#arrowV)"/>
+  <text x="470" y="447" class="label" text-anchor="end" fill="#5de4ff">DEFAULT</text><text x="1450" y="447" class="label" fill="#b894ff">WHEN CONTROL MATTERS</text>
+
+  <!-- Direct lane -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="480" rx="28" width="820" height="330" fill="#0d2841" stroke="#31cce8" stroke-width="3"/>
+    <text x="135" y="535" class="h2" fill="#5de4ff">DIRECT LANE · Work inside the stable route</text>
+    <text x="135" y="570" class="small">Research · content · files · read-only work · reversible local edits</text>
+    <rect x="135" y="610" rx="18" width="210" height="120" class="chip"/><text x="240" y="653" text-anchor="middle" class="h3">Hermes</text><text x="240" y="684" text-anchor="middle" class="small">route coordinator</text><text x="240" y="710" text-anchor="middle" class="small">in the active topic</text>
+    <rect x="395" y="610" rx="18" width="210" height="120" class="chip"/><text x="500" y="653" text-anchor="middle" class="h3">Tools &amp; Skills</text><text x="500" y="684" text-anchor="middle" class="small">MCP · browser</text><text x="500" y="710" text-anchor="middle" class="small">files · analytics</text>
+    <rect x="655" y="610" rx="18" width="210" height="120" class="chip"/><text x="760" y="653" text-anchor="middle" class="h3">Project Truth</text><text x="760" y="684" text-anchor="middle" class="small">DB · Git · Docs</text><text x="760" y="710" text-anchor="middle" class="small">artifacts</text>
+    <path d="M345 670 H385" stroke="#52dfff" stroke-width="4" marker-end="url(#arrowC)"/><path d="M605 670 H645" stroke="#52dfff" stroke-width="4" marker-end="url(#arrowC)"/>
+    <text x="135" y="775" class="body" fill="#9df2ff">The result returns to the same route — no heavyweight run required.</text>
+  </g>
+
+  <!-- Managed lane -->
+  <g filter="url(#shadow)">
+    <rect x="1010" y="480" rx="28" width="820" height="330" fill="#21143e" stroke="#9a78ff" stroke-width="3"/>
+    <text x="1055" y="535" class="h2" fill="#bea6ff">MANAGED V2 · Durable background execution</text>
+    <text x="1055" y="570" class="small">External writes · background work · retry · multi-worker · formal evidence</text>
+    <g>
+      <rect x="1055" y="610" rx="15" width="135" height="104" class="chip"/><text x="1122" y="650" text-anchor="middle" class="h3">Task</text><text x="1122" y="680" text-anchor="middle" class="small">durable ID</text>
+      <rect x="1220" y="610" rx="15" width="135" height="104" class="chip"/><text x="1287" y="650" text-anchor="middle" class="h3">Outbox</text><text x="1287" y="680" text-anchor="middle" class="small">queue</text>
+      <rect x="1385" y="610" rx="15" width="135" height="104" class="chip"/><text x="1452" y="650" text-anchor="middle" class="h3">Worker</text><text x="1452" y="680" text-anchor="middle" class="small">Codex</text>
+      <rect x="1550" y="610" rx="15" width="135" height="104" class="chip"/><text x="1617" y="650" text-anchor="middle" class="h3">Evidence</text><text x="1617" y="680" text-anchor="middle" class="small">SHA · proof</text>
+      <rect x="1715" y="610" rx="15" width="80" height="104" class="chip"/><text x="1755" y="650" text-anchor="middle" class="h3">QA</text><text x="1755" y="680" text-anchor="middle" class="small">review</text>
+      <path d="M1190 662 H1210M1355 662 H1375M1520 662 H1540M1685 662 H1705" stroke="#a985ff" stroke-width="4" marker-end="url(#arrowV)"/>
+    </g>
+    <text x="1055" y="758" class="body" fill="#d0c2ff">SQLite remains authority: lease, fencing, backup, rollback, review, pause.</text>
+    <text x="1055" y="788" class="small">HQ returns task_id and releases the turn — the worker runs independently.</text>
+  </g>
+
+  <!-- Memory stack -->
+  <text x="90" y="873" class="h2">Six memory layers · each owns one kind of truth</text>
+  <g>
+    <rect x="90" y="902" rx="14" width="270" height="180" class="memory"/><rect x="90" y="902" rx="14" width="270" height="8" fill="url(#cyan)"/>
+    <text x="115" y="948" class="label">1 · HOT CORE</text><text x="115" y="982" class="small">Rules and verified facts</text><text x="115" y="1015" class="small">owner · client · project</text><text x="115" y="1047" class="small">≤ 12 KB, revisioned</text>
+    <rect x="380" y="902" rx="14" width="270" height="180" class="memory"/><rect x="380" y="902" rx="14" width="270" height="8" fill="#4cbeff"/>
+    <text x="405" y="948" class="label">2 · WORK PACKET</text><text x="405" y="982" class="small">Current work state</text><text x="405" y="1015" class="small">objective · constraints</text><text x="405" y="1047" class="small">verified · next action</text>
+    <rect x="670" y="902" rx="14" width="270" height="180" class="memory"/><rect x="670" y="902" rx="14" width="270" height="8" fill="#727cff"/>
+    <text x="695" y="948" class="label">3 · EVENTS &amp; PROOF</text><text x="695" y="982" class="small">History and evidence</text><text x="695" y="1015" class="small">events · receipts</text><text x="695" y="1047" class="small">hash · evidence</text>
+    <rect x="960" y="902" rx="14" width="270" height="180" class="memory"/><rect x="960" y="902" rx="14" width="270" height="8" fill="url(#violet)"/>
+    <text x="985" y="948" class="label">4 · SCOPED RECALL</text><text x="985" y="982" class="small">Retrieve older facts</text><text x="985" y="1015" class="small">FTS5 · BM25</text><text x="985" y="1047" class="small">no cross-client fallback</text>
+    <rect x="1250" y="902" rx="14" width="270" height="180" class="memory"/><rect x="1250" y="902" rx="14" width="270" height="8" fill="#bf6cff"/>
+    <text x="1275" y="948" class="label">5 · PROJECT TRUTH</text><text x="1275" y="982" class="small">Canonical materials</text><text x="1275" y="1015" class="small">DB · Git · Vault · Docs</text><text x="1275" y="1047" class="small">project source of truth</text>
+    <rect x="1540" y="902" rx="14" width="290" height="180" class="memory"/><rect x="1540" y="902" rx="14" width="290" height="8" fill="url(#amber)"/>
+    <text x="1565" y="948" class="label">6 · COLD HISTORY</text><text x="1565" y="982" class="small">Chats and archives</text><text x="1565" y="1015" class="small">recovery / audit</text><text x="1565" y="1047" class="small">not authority</text>
+  </g>
+
+  <!-- rails -->
+  <rect x="90" y="1112" rx="16" width="1740" height="58" fill="#0c2033" stroke="#2b4d67" stroke-width="2"/>
+  <text x="285" y="1150" text-anchor="middle" class="body" fill="#5de4ff">ISOLATION <tspan fill="#91a8bd">· client/project scope</tspan></text>
+  <text x="960" y="1150" text-anchor="middle" class="body" fill="#bea6ff">CONTROL <tspan fill="#91a8bd">· pause · lease · fencing · write gates</tspan></text>
+  <text x="1595" y="1150" text-anchor="middle" class="body" fill="#ffbd68">RECOVERY <tspan fill="#91a8bd">· backup · rollback · evidence</tspan></text>
+</svg>

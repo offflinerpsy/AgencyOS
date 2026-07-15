@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AgencyOS discussions
+    url: https://github.com/offflinerpsy/AgencyOS/discussions
+    about: Ask about the architecture, use cases, or a custom AgencyOS deployment.
+  - name: Contact the owner
+    url: https://github.com/offflinerpsy
+    about: Contact Alex through GitHub for commercial inquiries.

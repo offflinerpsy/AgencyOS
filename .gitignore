@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+rendered/
+private/
+secrets/
+*.key
+*.pem
+*.pfx
+*.env
+.env*
