@@ -10,6 +10,7 @@
 [![Execution](https://img.shields.io/badge/Execution-Direct_%2B_Managed-8d70f7?style=for-the-badge)](#two-execution-lanes)
 [![Memory](https://img.shields.io/badge/Memory-6_Layers-f2a64b?style=for-the-badge)](#six-layers-of-memory)
 [![Implementation](https://img.shields.io/badge/Implementation-Proprietary-17253a?style=for-the-badge)](#commercial-availability)
+[![Discuss](https://img.shields.io/badge/Discuss_your-AgencyOS-2ea44f?style=for-the-badge&logo=github)](https://github.com/offflinerpsy/AgencyOS/discussions/1)
 
 <img src="assets/agencyos-hero.png" alt="AgencyOS local-first AI agency operating system" width="100%">
 
@@ -385,7 +386,7 @@ Every deployment is shaped around the client organization:
 
 Interested in building a private AgencyOS for your agency or company?
 
-- Start a conversation in [GitHub Discussions](https://github.com/offflinerpsy/AgencyOS/discussions)
+- Start with the [AgencyOS deployment discussion](https://github.com/offflinerpsy/AgencyOS/discussions/1)
 - Contact the owner through [@offflinerpsy](https://github.com/offflinerpsy)
 
 **Tell us how your team works today. We will show you how to turn it into an AI operating system without throwing away the systems that already work.**

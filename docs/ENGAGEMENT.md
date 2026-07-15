@@ -93,7 +93,7 @@ A deployment is designed so the organization retains:
 
 ## Start a conversation
 
-Open a topic in [GitHub Discussions](https://github.com/offflinerpsy/AgencyOS/discussions) or contact [@offflinerpsy](https://github.com/offflinerpsy).
+Join the [AgencyOS deployment discussion](https://github.com/offflinerpsy/AgencyOS/discussions/1) or contact [@offflinerpsy](https://github.com/offflinerpsy).
 
 Useful first questions:
 

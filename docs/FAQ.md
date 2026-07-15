@@ -46,4 +46,4 @@ Yes. A practical deployment can start with one owner surface, one client/project
 
 ## How do we discuss a deployment?
 
-Use [GitHub Discussions](https://github.com/offflinerpsy/AgencyOS/discussions) or contact [@offflinerpsy](https://github.com/offflinerpsy).
+Use the [AgencyOS deployment discussion](https://github.com/offflinerpsy/AgencyOS/discussions/1) or contact [@offflinerpsy](https://github.com/offflinerpsy).
