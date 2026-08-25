@@ -1,0 +1,35 @@
+schema_version: 1
+client_id: dreamwood
+project_id: maharani
+display_name: Maharani
+status: active
+owner_surface: chatgpt_work_cloud
+execution_mode: managed
+primary_execution_host: macbook
+secondary_execution_host: windows
+secondary_host_policy: browser_and_non_codex_tasks_only
+private_transport: tailscale
+
+github_repository: https://github.com/offflinerpsy/maharani
+github_default_branch: codex/maharani-wordpress-homepage
+project_contract: AGENTS.md
+project_manifest: .agencyos/project.yaml
+active_handoff: handoffs/ACTIVE.md
+
+operations_sheet: https://docs.google.com/spreadsheets/d/17EvSZHdROP6qDHvzMwSHWyUnvBEJnchEi9d1t4pc3_4/edit
+source_drive_root: https://drive.google.com/drive/folders/1ImcRStZs5XQopirpNZEePdOND2E-vkBb
+
+wordpress_environment: staging
+wordpress_gate: novamira-ybcjy022cl-wpdns
+production_enabled: false
+production_requires_owner_gate: true
+
+routing:
+  work_hq: owner_intake_planning_review
+  codex: repo_implementation
+  wordpress_mcp: typed_staging_mutation
+  browser: visual_qa_and_authenticated_ui_fallback
+
+notes:
+  - Existing Maharani repo contract and .agencyos/project.yaml remain authoritative for project-specific execution.
+  - This registry file supplies AgencyOS cross-project routing only; it must not override project-local safety gates.
