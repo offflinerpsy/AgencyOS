@@ -1,0 +1,42 @@
+schema_version: 1
+client_id: dreamwood
+project_id: primavera
+display_name: Primavera
+status: active
+owner_surface: chatgpt_work_cloud
+execution_mode: managed
+primary_execution_host: macbook
+secondary_execution_host: windows
+secondary_host_policy: browser_and_non_codex_tasks_only
+private_transport: tailscale
+
+github_repository: null
+github_default_branch: null
+repo_status: not_registered
+
+operations_sheet: https://docs.google.com/spreadsheets/d/1X3wOr273ZMrSPRetBEZhpgw269yJMO3dImoKD19L7Ok/edit
+work_cloud_hq_prompt: https://docs.google.com/document/d/1COjgU247KVKQmt5Y7D8FmbAuQVLhukh9p0TJPN_JsOk/edit
+source_drive_root: https://drive.google.com/drive/folders/1nhNu3jREvlJ50Id3mD0R5DYkMMD4F9iW
+
+current_gate: G1_cloud_migration_complete
+current_state:
+  p001_home: approved
+  p003_services_pricing: active_owner_revision
+  next: work_hq_bootstrap_and_parallel_page_fanout
+
+wordpress_environment: null
+wordpress_gate: null
+production_enabled: false
+production_requires_owner_gate: true
+
+routing:
+  work_hq: canonical_owner_orchestrator
+  operations_sheet: operational_truth
+  drive: source_and_design_artifacts
+  codex: implementation_only_after_repo_or_workspace_packet_exists
+  browser: visual_qa_and_authenticated_ui_fallback
+
+notes:
+  - The native Google Sheet is the operational source of truth; chat memory is not.
+  - Do not invent a repository, WordPress connector, production domain, legal/contact facts, pricing, analytics IDs, or release credentials.
+  - Codex must execute an accepted specification; it must not invent copy, structure, claims, assets, or design decisions.
