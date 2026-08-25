@@ -1,6 +1,7 @@
 ---
 name: agencyos-wordpress-staging-gate
 description: Apply and verify a bounded WordPress change on staging through typed MCP abilities, preserving revision evidence and rollback before any production promotion.
+disable-model-invocation: true
 ---
 
 # AgencyOS WordPress Staging Gate
