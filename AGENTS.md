@@ -1,6 +1,6 @@
 # AgencyOS Agent Contract
 
-This repository is the portable operating layer for AgencyOS across ChatGPT Work, Codex, Hermes, browser/computer-use agents, and MCP-connected systems.
+This file defines the portable agent contract used across ChatGPT Work, Codex, Hermes, browser/computer-use agents, and MCP-connected systems. It extends the existing AgencyOS architecture; it does not redefine the whole repository as a ChatGPT/Codex layer.
 
 ## Canonical authority
 
